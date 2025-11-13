@@ -1,0 +1,50 @@
+[
+  {
+    "id": 1,
+    "name": "Plush Chiikawa (S)",
+    "price": 3290,
+    "category": "Plush",
+    "desc": "The cutest main character. Can cry, but tries their best.",
+    "img": "assets/img/1.jpg"
+  },
+  {
+    "id": 2,
+    "name": "Hachiware Figure",
+    "price": 2990,
+    "category": "Figure",
+    "desc": "Chiikawa's best friend. Can talk and often sings.",
+    "img": "assets/img/2.jpg"
+  },
+  {
+    "id": 3,
+    "name": "Plush Usagi",
+    "price": 3290,
+    "category": "Plush",
+    "desc": "\"Yay-ha!\" The loud, chaotic, and lovable friend.",
+    "img": "assets/img/3.jpg"
+  },
+  {
+    "id": 4,
+    "name": "Fairy Usagi",
+    "price": 3490,
+    "category": "Plush",
+    "desc": "It's Usagi in a cute fairy costume! Still just as wild.",
+    "img": "assets/img/4.jpg"
+  },
+  {
+    "id": 5,
+    "name": "Plush Hachiware",
+    "price": 3290,
+    "category": "Plush",
+    "desc": "The reliable and friendly Hachiware, now in a soft plush form.",
+    "img": "assets/img/5.jpg"
+  },
+  {
+    "id": 6,
+    "name": "Ice Cream Usagi Exclusive",
+    "price": 5990,
+    "category": "Plush",
+    "desc": "A rare collector's item! Super-soft Usagi enjoying an ice cream cone.",
+    "img": "assets/img/6.jpg"
+  }
+]
